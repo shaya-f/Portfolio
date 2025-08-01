@@ -1,0 +1,27 @@
+:root {
+  font-family: Inter, system-ui, "Segoe UI", sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: dark;
+  color: #ffffff;
+  background-color: #13051f;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@media (prefers-color-schema: light) {
+  :root {
+    --text-color: #334155;
+    --bg-color: #f1f5f9;
+    --card-bg: #ffffff;
+    --section-bg: #ffffff;
+    --header-bg: rgba(255, 255, 255, 0.9);
+    --shadow-color: rgba(0, 0, 0, 0, 0.08);
+    color: #334155;
+    background-color: #f1f5f9;
+  }
+}

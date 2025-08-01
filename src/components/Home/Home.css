@@ -1,0 +1,158 @@
+.home-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 4rem 2rem;
+}
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  gap: 5rem;
+  padding: 2rem 0;
+}
+
+.hero-content {
+  max-width: 600px;
+}
+
+.hero-content h1 {
+  font-size: 3.5rem;
+  line-height: 1.1;
+  font-weight: 700;
+  margin-bottom: 2rem;
+}
+
+.highlight-text {
+  color: var(--primary-color);
+}
+
+.secondary-text {
+  color: var(--secondary-color);
+}
+
+.cta-buttons {
+  margin-top: 2rem;
+}
+
+.stats-section {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  margin-top: 2rem;
+}
+
+.stat-item {
+  display: flex;
+  gap: 1.5rem;
+  align-items: flex-start;
+}
+
+.stat-icon {
+  width: 50px;
+  height: 50px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  flex-shrink: 0;
+}
+
+.stat-icon.projects {
+  background-color: var(--primary-color);
+  border-radius: var(--border-radius);
+  position: relative;
+}
+
+.stat-icon.projects::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 30px;
+  height: 20px;
+  border: 3px solid white;
+  border-top: 0;
+}
+
+.stat-icon.experience {
+  background-color: var(--primary-color);
+  border-radius: var(--border-radius);
+  position: relative;
+}
+
+.stat-icon.experience::before {
+  content: "";
+  position: absolute;
+  top: 15px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 15px;
+  height: 15px;
+  background-color: #fff;
+  border-radius: 50%;
+}
+
+.stat-icon.experience::after {
+  content: "";
+  position: absolute;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 26px;
+  height: 13px;
+  border: 3px solid white;
+  border-radius: 3px 3px 10px 10px;
+  border-top: 0;
+}
+
+.stat-icon.clients {
+  background-color: var(--primary-color);
+  border-radius: var(--border-radius);
+  position: relative;
+}
+
+.stat-icon.clients::before {
+  content: "★";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  font-size: 30px;
+}
+
+.stat-content h3 {
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+  color: #00ced1;
+}
+
+.stat-content p {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 4rem;
+  }
+
+  .hero-content,
+  .stats-section {
+    flex: 1;
+  }
+}
+
+@media (max-width: 768px) {
+  .home-container {
+    padding: 2rem 1rem;
+  }
+
+  .hero-content h1 {
+    font-size: 2.5rem;
+  }
+}
